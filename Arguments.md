@@ -5,7 +5,7 @@ Status: Active -> New features and updates are in development
 ***
 
 ## Arguments
-The arguments section of a script is a list of object each defining an argument for the script. Each argument contains a name, a type, and an optional type-meta. Arguments are order dependent, meaning that the order of the arguments in your list correlate directly the order the arguments must be entered in.
+The arguments section of a script is a list of objects each defining an argument for the script. Each argument contains a name, a type, and an optional type-meta. Arguments are order dependent, meaning that the order of the arguments in your list correlate directly the order the arguments must be entered in.
 
 #### Example - Arguments
 This argument accepts the name of a player followed by a message of any length.
