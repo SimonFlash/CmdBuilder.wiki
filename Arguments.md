@@ -1,6 +1,6 @@
-CmdControl - Developed by Simon_Flash (mcsimonflash@gmail.com)
-Current Version: 1.0.0
-Status: Active -> New features and updates are in development
+CmdControl - Developed by Simon_Flash (mcsimonflash@gmail.com)  
+Current Version: 1.0.0  
+Status: Active -> New features and updates are in development  
 
 ***
 
@@ -62,7 +62,7 @@ arguments=[
     }
 ]
 /command Simon_Flash
- - If a player named 'Simon_Flash' is not online, the check check fails
+ - If a player named "Simon_Flash" is not online, the check check fails
 
 arguments=[
     {
@@ -71,9 +71,9 @@ arguments=[
     }
 ]
 /command 7
- - '7' is a valid integer, so the type check succeeds
+ - "7" is a valid integer, so the type check succeeds
 /command seven
- - 'seven' is not a valid integer, so the type check fails
+ - "seven" is not a valid integer, so the type check fails
 ```
 
 ***
@@ -96,8 +96,8 @@ arguments=[
     }
 ]
 /command -4 test one two
- - `-4` is an integer, but is not within the range `0 < #`
- - `test+one+two` becomes the value of the message argument
+ - "-4" is an integer, but is not within the range "0 < #"
+ - "test+one+two" becomes the value of the message argument
 ```
 ### Available Types
 The following argument types may be used. The expected value for the argument is shown in the indented bullet point below the name of the type.
@@ -106,9 +106,9 @@ The following argument types may be used. The expected value for the argument is
 |---------------|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
 | Boolean       | `true` or `false`               | None                                                                                                                           |
 | Choices       | Choice in meta                  | List of choices, comma separated: `a, b, c, d`                                                                                  |
-| Double        | A double (decimal) number       | Range of acceptable doubles: `0 < #` (greater than 0), `-10 <= # <= 10` (between -10 & 10 inclusive  |
+| Double        | A decimal number       | Range of acceptable doubles: `0 < #` (greater than 0), `-10 <= # <= 10` (between -10 & 10 inclusive  |
 | Inject        | Injects a value into a variable | The value to be injected: `Server Name`                                                                                         |
-| Integer       | An integer (whole) number       | Range of acceptable integers: `0 < #` (greater than 0), `-10 <= # <= 10` (between -10 & 10 inclusive) |
+| Integer       | An whole number       | Range of acceptable integers: `0 < #` (greater than 0), `-10 <= # <= 10` (between -10 & 10 inclusive) |
 | Item          | An item id                      | None                                                                            |
 | JoinedStrings | A list of strings               | The character to join strings together: ` ` (space), `+`                                                                                |
 | Player        | A player (online) name          | None                                                                                                                           |
